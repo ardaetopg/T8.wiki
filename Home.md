@@ -7,7 +7,7 @@ The project dataset (Roboflow): [Click Here To Go To Roboflow](https://universe.
 
 The project presentation link (In Canva): [Click Here To Go To Canva](https://www.canva.com/design/DAGSxw8jUMA/f1ZD_LNt3Nm4v3hQPsgNbw/edit?utm_content=DAGSxw8jUMA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-Project presentation download link (Pdf) (Does not contain the video): [Click Here To Download](https://github.com/Latte248/SpaceSoftware/raw/main/Space%20Software.pdf)
+Project presentation download link (Pdf) (Does not contain the video): [Click Here To Download](https://github.com/ardaetopg/T8/blob/main/T8_long.pdf)
 
 Project presentation download link (Pptx): [Click Here To Download](https://github.com/Latte248/SpaceSoftware/raw/main/Space%20Software.pptx)
 
